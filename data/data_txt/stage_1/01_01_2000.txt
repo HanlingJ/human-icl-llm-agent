@@ -1,0 +1,192 @@
+trial_1_expression=
+"""
+- Subj #202
+Okay, first one. What should we try?
+- Subj #201
+Maybe start simple, like A plus A.
+- Subj #203
+Yeah, doubling one letter tells us if the answer has a carry.
+- Subj #202
+Right, and if the result is two letters then A has to be five or more.
+- Subj #201
+Let's do A+A so we can get a clean constraint.
+"""
+trial_1_guess=
+"""
+- Subj #202
+It gives JG, so A must be at least five.
+- Subj #203
+And G has to be even because it is the ones digit of A plus A.
+- Subj #201
+So A could be 5, 6, 7, 8, or 9, and J is probably 1 if there is a carry.
+- Subj #202
+Let's put J as 1 for now and keep G even.
+- Subj #203
+Maybe try C+C next so we can compare another double.
+"""
+trial_2_expression=
+"""
+- Subj #203
+Since J is one, another double would help.
+- Subj #202
+Let's do C plus C.
+- Subj #201
+Good. If it gives one digit, then C is less than five.
+- Subj #202
+Typing C+C now.
+"""
+trial_2_guess=
+"""
+- Subj #201
+It says H, so no carry. C is less than five.
+- Subj #202
+H is even too.
+- Subj #203
+Available even numbers are 0, 2, 4, 6, 8, but G may already use one.
+- Subj #201
+C cannot be zero if H is zero, because different letters need different numbers.
+- Subj #202
+Let's not guess C yet. Use A plus C to connect the two.
+"""
+trial_3_expression=
+"""
+- Subj #201
+A plus C should tell us more because A is high and C is low.
+- Subj #203
+Yeah, if the result starts with J then we know it crosses ten.
+- Subj #202
+Okay, A+C.
+- Subj #201
+Then we can narrow A or C from the last digit.
+"""
+trial_3_guess=
+"""
+- Subj #202
+The result is JD.
+- Subj #203
+So A plus C is ten plus D.
+- Subj #201
+If J is 1, D is the ones digit after the carry.
+- Subj #202
+A might be 8 and C might be 3, giving 11, but D would be 1, so that cannot be right.
+- Subj #203
+Try A equals 7 and C equals 4, then D is 1, also conflict.
+- Subj #201
+What about A 6 and C 4, then D is 0. That works with J as 1.
+- Subj #202
+Let's mark A as 6, C as 4, D as 0 for now.
+"""
+trial_4_expression=
+"""
+- Subj #203
+We still need B, E, F, I.
+- Subj #201
+Use B+B maybe. Another double is efficient.
+- Subj #202
+Yes, B+B can reveal another even result.
+- Subj #203
+Let's do B+B.
+"""
+trial_4_guess=
+"""
+- Subj #202
+It gives F, only one digit.
+- Subj #201
+So B is less than five, but C is already four and D is zero.
+- Subj #203
+B could be 2 or 3 maybe. If B is 3 then F is 6, but A is 6, conflict.
+- Subj #201
+So B has to be 2 and F is 4, but C is 4 conflict.
+- Subj #202
+Then our earlier C might be wrong.
+- Subj #203
+Maybe A was 8 and C was 2, then A+C is 10 so D is 0. That fits.
+- Subj #201
+Then B can be 3 and F is 6. Let's update A 8, C 2, D 0, B 3, F 6.
+"""
+trial_5_expression=
+"""
+- Subj #202
+Remaining numbers are 4, 5, 7, 9 for E, G, H, I.
+- Subj #201
+We know G from A+A. If A is 8, A+A is 16, so G is 6, but F is 6 conflict.
+- Subj #203
+Then A can't be 8.
+- Subj #202
+If A is 7, A+A is 14, so J is 1 and G is 4.
+- Subj #201
+Then C plus A gave JD, so C plus 7 equals 10 plus D. If C is 3 then D is 0.
+- Subj #203
+That makes B+B maybe 8 if B is 4, so F is 8.
+- Subj #202
+Let's test E+E to find another remaining number.
+"""
+trial_5_guess=
+"""
+- Subj #202
+E+E gives JH.
+- Subj #201
+So E is 5 or more, and the tens digit stays J.
+- Subj #203
+If E is 9, E+E is 18, so H is 8.
+- Subj #201
+That fits the remaining numbers.
+- Subj #202
+Set E as 9 and H as 8.
+"""
+trial_6_expression=
+"""
+- Subj #201
+Let's list assigned carefully: A 7, J 1, G 4, C 3, D 0, E 9, H 8.
+- Subj #202
+Missing B, F, and I are 2, 5, and 6.
+- Subj #203
+Let's use a final expression with the missing letters instead of guessing.
+- Subj #202
+Try B plus C.
+"""
+trial_6_guess=
+"""
+- Subj #202
+B+C gives F.
+- Subj #201
+C is 3, so B plus 3 equals F with no carry.
+- Subj #203
+If B is 2, F is 5. Then I is 6.
+- Subj #201
+That works.
+- Subj #202
+Submit B 2, F 5, I 6.
+"""
+trial_7_expression=
+"""
+
+"""
+trial_7_guess=
+"""
+
+"""
+trial_8_expression=
+"""
+
+"""
+trial_8_guess=
+"""
+
+"""
+trial_9_expression=
+"""
+
+"""
+trial_9_guess=
+"""
+
+"""
+trial_10_expression=
+"""
+
+"""
+trial_10_guess=
+"""
+
+"""

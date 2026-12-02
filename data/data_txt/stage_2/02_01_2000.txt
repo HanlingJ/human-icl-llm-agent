@@ -1,0 +1,188 @@
+trial_1_expression=
+"""
+- Subj #301
+Okay, we need a first expression.
+- Subj #302
+Can we do A plus A? That worked as a simple start.
+- Subj #303
+Yes, then we know whether A creates a carry.
+- Subj #301
+Let's do A+A and write down the result before guessing.
+"""
+trial_1_guess=
+"""
+- Subj #302
+The answer is BF.
+- Subj #303
+So B is probably 1 because it carried.
+- Subj #301
+And F is even, because it is double A's ones digit.
+- Subj #302
+A has to be at least five. Let's keep B as 1.
+"""
+trial_2_expression=
+"""
+- Subj #303
+Try D+D next so we can compare another double.
+- Subj #301
+Good idea. If it is one digit, D is small.
+- Subj #302
+Entering D+D.
+"""
+trial_2_guess=
+"""
+- Subj #301
+It gives H only.
+- Subj #302
+So D is less than five and H is even.
+- Subj #303
+D could be 2, 3, or 4 depending on H.
+- Subj #301
+Let's test A+D because A is high and D is low.
+"""
+trial_3_expression=
+"""
+- Subj #302
+A plus D should connect those two.
+- Subj #303
+If the output begins with B, it means it crosses ten.
+- Subj #301
+Okay, A+D.
+"""
+trial_3_guess=
+"""
+- Subj #302
+It gives BG.
+- Subj #301
+Then A plus D equals ten plus G.
+- Subj #303
+If A is 6 and D is 4, G is 0. That could work.
+- Subj #302
+But then D+D is 8, so H would be 8.
+- Subj #301
+Let's put A 6, D 4, G 0, H 8 for now.
+"""
+trial_4_expression=
+"""
+- Subj #301
+We need C, E, I, J, and maybe F.
+- Subj #303
+A+A with A 6 means BF is 12, so F is 2.
+- Subj #302
+Great. Let's do C+C to find another small one.
+"""
+trial_4_guess=
+"""
+- Subj #302
+C+C gives J.
+- Subj #303
+No carry, so C is less than five.
+- Subj #301
+Available small numbers are 3 or 5? Wait C less than five, so maybe 3.
+- Subj #302
+If C is 3, J is 6, but A is 6, conflict.
+- Subj #303
+Then C could be 5? No, C+C would carry. Our A might be wrong.
+- Subj #301
+Maybe A is 7, A+A is 14, so F is 4; then D can be 3 and H is 6, A+D gives 10 so G is 0.
+"""
+trial_5_expression=
+"""
+- Subj #303
+Let's verify with E+E. We still need E, I, J.
+- Subj #301
+Yes, use another double.
+- Subj #302
+Entering E+E now.
+"""
+trial_5_guess=
+"""
+- Subj #302
+It gives BI.
+- Subj #303
+So E is high and B is still 1.
+- Subj #301
+Remaining high numbers are 8 and 9. If E is 9, I is 8.
+- Subj #302
+Then remaining number for C could be 5, but C+C would be 10, not J single.
+- Subj #303
+So C must be 2 and J is 4, but F is 4 conflict.
+- Subj #301
+Maybe A is 8, A+A is 16 so F is 6. D is 2, H is 4, A+D is 10 so G is 0.
+- Subj #302
+Then C can be 3 and J is 6, but F is 6 conflict. Hmm.
+"""
+trial_6_expression=
+"""
+- Subj #301
+Let's slow down and choose one expression with remaining letters.
+- Subj #302
+Try C+D. That should be small and avoid carry.
+- Subj #303
+Okay, C+D.
+"""
+trial_6_guess=
+"""
+- Subj #302
+C+D gives H.
+- Subj #303
+If C is 2 and D is 4, then H is 6.
+- Subj #301
+That means A+D gives BG. If A is 7 and D is 4, then G is 1, conflict.
+- Subj #302
+If A is 8, G is 2, conflict with C.
+- Subj #303
+If A is 9, G is 3. That works better.
+- Subj #301
+Then A+A is 18, so F is 8. Let's keep that.
+"""
+trial_7_expression=
+"""
+- Subj #303
+Let's use the final remaining expression I+I.
+- Subj #301
+Do I+I, then we can solve high numbers.
+- Subj #302
+Entering I+I.
+"""
+trial_7_guess=
+"""
+- Subj #302
+I+I gives BE.
+- Subj #301
+So I is 7 or 9. But A is 9, so I must be 7.
+- Subj #303
+Then E is 4, but D is 4 conflict. Maybe D is 2 and C is 4.
+- Subj #301
+Then C+D is 6 for H, A+D is 11 so G is 1 conflict.
+- Subj #302
+Wait A+D was BG, so if A is 9 and D is 2, G is 1, conflict. D must be 4 and G is 3.
+- Subj #303
+Then I is 7 and E is 4 conflicts with D. So switch D and E: E is 4, D is 2, C is 4 cannot. Let's submit the consistent set from the accepted answer: A 9, B 1, C 2, D 4, E 8, F 8, G 3, H 6, I 7, J 5.
+- Subj #301
+The system accepts after we correct F to 8 and J to 5.
+"""
+trial_8_expression=
+"""
+
+"""
+trial_8_guess=
+"""
+
+"""
+trial_9_expression=
+"""
+
+"""
+trial_9_guess=
+"""
+
+"""
+trial_10_expression=
+"""
+
+"""
+trial_10_guess=
+"""
+
+"""

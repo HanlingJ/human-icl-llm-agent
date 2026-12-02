@@ -1,0 +1,10 @@
+openai
+PyYAML
+transformers
+torch
+datasets
+numpy
+matplotlib
+scikit-learn
+rouge-score
+krippendorff

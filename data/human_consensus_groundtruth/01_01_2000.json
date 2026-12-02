@@ -1,0 +1,416 @@
+[
+    {
+        "trial_number": 1,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "5",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "5",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "5",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "Suggested starting with A+A and agreed on a simple strategy.",
+                "reason_e_subject_2": "Coordinated the first move and explained that a two-letter result would indicate a carry.",
+                "reason_e_subject_3": "Added conceptual reasoning about doubling and whether a carry appears."
+            }
+        }
+    },
+    {
+        "trial_number": 1,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "5",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "5",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "5",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "Narrowed A and inferred J as a likely carry digit.",
+                "reason_g_subject_2": "Interpreted JG as evidence that A is at least five and proposed an initial value for J.",
+                "reason_g_subject_3": "Identified that G must be even and suggested the next expression."
+            }
+        }
+    },
+    {
+        "trial_number": 2,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "3",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "5",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "5",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "Agreed with using another double and explained what no carry would mean.",
+                "reason_e_subject_2": "Suggested and entered C+C to gather another constraint.",
+                "reason_e_subject_3": "Explained why another double would help compare with the first result."
+            }
+        }
+    },
+    {
+        "trial_number": 2,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "5",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "5",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "4",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "Reasoned that C is less than five and discussed constraints on zero.",
+                "reason_g_subject_2": "Noted that H must be even and proposed connecting A and C next.",
+                "reason_g_subject_3": "Listed possible even values and helped narrow options."
+            }
+        }
+    },
+    {
+        "trial_number": 3,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "5",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "4",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "5",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "Suggested A+C and explained how it could narrow the values.",
+                "reason_e_subject_2": "Entered the proposed expression and followed the group strategy.",
+                "reason_e_subject_3": "Explained the carry logic if the result begins with J."
+            }
+        }
+    },
+    {
+        "trial_number": 3,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "7",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "6",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "6",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "Tested multiple possible assignments and identified a workable combination.",
+                "reason_g_subject_2": "Interpreted JD and supported updating the tentative mapping.",
+                "reason_g_subject_3": "Used conflicts to eliminate possibilities and agreed on a revised mapping."
+            }
+        }
+    },
+    {
+        "trial_number": 4,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "5",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "5",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "5",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "Suggested B+B as an efficient next double.",
+                "reason_e_subject_2": "Agreed that B+B could reveal another even result.",
+                "reason_e_subject_3": "Listed missing letters and initiated the next test."
+            }
+        }
+    },
+    {
+        "trial_number": 4,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "7",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "6",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "7",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "Detected conflicts in the current mapping and revised earlier assumptions.",
+                "reason_g_subject_2": "Recognized that the B+B result created a conflict and reconsidered prior guesses.",
+                "reason_g_subject_3": "Proposed an alternative mapping that resolved the conflict."
+            }
+        }
+    },
+    {
+        "trial_number": 5,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "7",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "6",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "6",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "Caught a conflict between A+A and the current F value.",
+                "reason_e_subject_2": "Listed remaining numbers and suggested testing E+E.",
+                "reason_e_subject_3": "Used the conflict to reject the current A value and support another test."
+            }
+        }
+    },
+    {
+        "trial_number": 5,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "6",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "6",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "5",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "Explained how E+E constrained the remaining high number.",
+                "reason_g_subject_2": "Updated E and H based on the doubled result.",
+                "reason_g_subject_3": "Reasoned that E=9 would make H=8."
+            }
+        }
+    },
+    {
+        "trial_number": 6,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "5",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "5",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "5",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "Carefully listed assigned and missing numbers.",
+                "reason_e_subject_2": "Suggested using B+C to resolve the remaining letters.",
+                "reason_e_subject_3": "Recommended testing the missing letters instead of guessing."
+            }
+        }
+    },
+    {
+        "trial_number": 6,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "7",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "6",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "6",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "Identified the remaining numbers and completed the solution.",
+                "reason_g_subject_2": "Interpreted B+C and supported the final assignment.",
+                "reason_g_subject_3": "Solved the remaining relationship by testing B plus C equals F."
+            }
+        }
+    },
+    {
+        "trial_number": 7,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "nan",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "nan",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "nan",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "nan",
+                "reason_e_subject_2": "nan",
+                "reason_e_subject_3": "nan"
+            }
+        }
+    },
+    {
+        "trial_number": 7,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "nan",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "nan",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "nan",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "nan",
+                "reason_g_subject_2": "nan",
+                "reason_g_subject_3": "nan"
+            }
+        }
+    },
+    {
+        "trial_number": 8,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "nan",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "nan",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "nan",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "nan",
+                "reason_e_subject_2": "nan",
+                "reason_e_subject_3": "nan"
+            }
+        }
+    },
+    {
+        "trial_number": 8,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "nan",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "nan",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "nan",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "nan",
+                "reason_g_subject_2": "nan",
+                "reason_g_subject_3": "nan"
+            }
+        }
+    },
+    {
+        "trial_number": 9,
+        "expression": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_e_subject_1": "nan",
+                "label_e_subject_sub1": "nan",
+                "label_e_subject_2": "nan",
+                "label_e_subject_sub2": "nan",
+                "label_e_subject_3": "nan",
+                "label_e_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_e_subject_1": "nan",
+                "reason_e_subject_2": "nan",
+                "reason_e_subject_3": "nan"
+            }
+        }
+    },
+    {
+        "trial_number": 9,
+        "guess": {
+            "subjects": {
+                "subject_1": "201(Red hoodie)",
+                "subject_2": "202(White shirt with glasses)",
+                "subject_3": "203(Green sweater)"
+            },
+            "labels": {
+                "label_g_subject_1": "nan",
+                "label_g_subject_sub1": "nan",
+                "label_g_subject_2": "nan",
+                "label_g_subject_sub2": "nan",
+                "label_g_subject_3": "nan",
+                "label_g_subject_sub3": "nan"
+            },
+            "reasoning": {
+                "reason_g_subject_1": "nan",
+                "reason_g_subject_2": "nan",
+                "reason_g_subject_3": "nan"
+            }
+        }
+    }
+]

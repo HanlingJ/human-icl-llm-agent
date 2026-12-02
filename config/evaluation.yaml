@@ -1,0 +1,6 @@
+paths:
+  eval_path1: ./data/human_consensus_groundtruth
+  eval_path2: ./outputs/icl_zero_shot/Initial_ICAP/Zeroshot/gpt-4o
+settings:
+  stage: stage123
+

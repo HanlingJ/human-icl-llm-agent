@@ -1,0 +1,50 @@
+project:
+  name: cognitive-engagement-icap-cogsci-2026
+  paper_title: "Measuring Cognitive Engagement in Collaborative Discourse with an Extended ICAP Framework: Comparing Human Annotation, In-Context Learning, and Reflective LLM Agents"
+
+environment:
+  openai_api_key_env: OPENAI_API_KEY
+  huggingface_home_env: HF_HOME
+
+paths:
+  data_root: ./data
+  outputs_root: ./outputs
+  cache_root: ./.cache
+  transcripts:
+    stage_1: ./data/data_txt/stage_1
+    stage_2: ./data/data_txt/stage_2
+    stage_3: ./data/data_txt/stage_3
+  codebooks:
+    human_consensus_groundtruth: ./data/human_consensus_groundtruth
+
+  outputs:
+    icl_zero_shot: ./outputs/icl_zero_shot
+    reflective_agent_individual: ./outputs/reflective_agents/individual
+    annotation_output_gpt52: ./outputs/reflective_agents/annotation_output
+    annotation_output_gpt4o: ./outputs/reflective_agents/annotation_output_gpt4o
+  cache:
+    huggingface_transformers: ./.cache/huggingface/transformers
+
+experiments:
+  icl:
+    n_runs: 1
+    example_tag: 1
+    n_examples:   # 0 = zero-shot, >0 = ICL (examples from a disjoint transcript)
+      - 0
+      - 1
+    transcript_stages:
+      - stage_1
+      - stage_2
+      - stage_3
+    criteria_versions:   # Original ICAP (Table 1), Cri-V1, Cri-V2 (Appendix D)
+      - Initial_ICAP
+      - Cri-V1
+      - Cri-V2
+    models:
+      - gpt-5.2
+      - gpt-4o
+  agent:
+    models:   # A1 = GPT-4o, A2 = GPT-5.2
+      - gpt-4o
+      - gpt-5.2
+    transcript_stage: stage_1

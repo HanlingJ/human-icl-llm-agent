@@ -1,0 +1,162 @@
+[
+  {
+    "trial_number": 1,
+    "expression": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_e_subject_1": "6",
+        "label_e_subject_2": "5",
+        "label_e_subject_3": "4"
+      },
+      "reasoning": {
+        "reason_e_subject_1": "initiates the strategy and leads discussion",
+        "reason_e_subject_2": "supports idea and suggests A+A",
+        "reason_e_subject_3": "agrees but contributes minimally"
+      }
+    }
+  },
+  {
+    "trial_number": 1,
+    "guess": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_g_subject_1": "6",
+        "label_g_subject_2": "5",
+        "label_g_subject_3": "4"
+      },
+      "reasoning": {
+        "reason_g_subject_1": "decides final value",
+        "reason_g_subject_2": "proposes constraint for A",
+        "reason_g_subject_3": "agrees with others"
+      }
+    }
+  },
+  {
+    "trial_number": 2,
+    "expression": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_e_subject_1": "6",
+        "label_e_subject_2": "6",
+        "label_e_subject_3": "3"
+      },
+      "reasoning": {
+        "reason_e_subject_1": "updates known info and continues reasoning",
+        "reason_e_subject_2": "actively suggests B+B",
+        "reason_e_subject_3": "minimal participation"
+      }
+    }
+  },
+  {
+    "trial_number": 2,
+    "guess": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_g_subject_1": "6",
+        "label_g_subject_2": "6",
+        "label_g_subject_3": "5"
+      },
+      "reasoning": {
+        "reason_g_subject_1": "confirms logic",
+        "reason_g_subject_2": "proposes B=4",
+        "reason_g_subject_3": "agrees"
+      }
+    }
+  },
+  {
+    "trial_number": 3,
+    "expression": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_e_subject_1": "5",
+        "label_e_subject_2": "5",
+        "label_e_subject_3": "4"
+      },
+      "reasoning": {
+        "reason_e_subject_1": "tracks known variables",
+        "reason_e_subject_2": "asks about next variable",
+        "reason_e_subject_3": "suggests C+C"
+      }
+    }
+  },
+  {
+    "trial_number": 3,
+    "guess": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_g_subject_1": "5",
+        "label_g_subject_2": "5",
+        "label_g_subject_3": "5"
+      },
+      "reasoning": {
+        "reason_g_subject_1": "proposes small value",
+        "reason_g_subject_2": "narrows range",
+        "reason_g_subject_3": "suggests final guess"
+      }
+    }
+  },
+  {
+    "trial_number": 4,
+    "expression": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_e_subject_1": "6",
+        "label_e_subject_2": "5",
+        "label_e_subject_3": "4"
+      },
+      "reasoning": {
+        "reason_e_subject_1": "identifies missing variables",
+        "reason_e_subject_2": "suggests D+E",
+        "reason_e_subject_3": "supports idea"
+      }
+    }
+  },
+  {
+    "trial_number": 4,
+    "guess": {
+      "subjects": {
+        "subject_1": "401",
+        "subject_2": "402",
+        "subject_3": "403"
+      },
+      "labels": {
+        "label_g_subject_1": "6",
+        "label_g_subject_2": "5",
+        "label_g_subject_3": "5"
+      },
+      "reasoning": {
+        "reason_g_subject_1": "interprets result",
+        "reason_g_subject_2": "suggests even number",
+        "reason_g_subject_3": "confirms"
+      }
+    }
+  }
+]

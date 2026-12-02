@@ -1,0 +1,119 @@
+trial_1_expression=
+"""
+- Subj #401
+Alright let's start simple
+- Subj #402
+Yeah maybe A+A again
+- Subj #403
+That worked before
+- Subj #401
+We just need a baseline
+"""
+trial_1_guess=
+"""
+- Subj #402
+So A should be above 5
+- Subj #403
+Yeah at least 6
+- Subj #401
+Let’s just try 6
+"""
+
+trial_2_expression=
+"""
+- Subj #401
+Now we know A is 6
+- Subj #402
+Try B+B
+- Subj #403
+Yeah test another variable
+"""
+trial_2_guess=
+"""
+- Subj #402
+B could be 4
+- Subj #401
+That makes sense
+- Subj #403
+Try 4
+"""
+
+trial_3_expression=
+"""
+- Subj #401
+We have A and B now
+- Subj #402
+What about C?
+- Subj #403
+Try C+C
+"""
+trial_3_guess=
+"""
+- Subj #401
+C is probably small
+- Subj #402
+Maybe 1 or 2
+- Subj #403
+Try 1
+"""
+
+trial_4_expression=
+"""
+- Subj #401
+Now we missing D, E
+- Subj #402
+Try D+E
+- Subj #403
+That should give info
+"""
+trial_4_guess=
+"""
+- Subj #401
+E looks even
+- Subj #402
+Try 8
+- Subj #403
+Yeah that works
+"""
+
+trial_5_expression=
+"""
+"""
+trial_5_guess=
+"""
+"""
+
+trial_6_expression=
+"""
+"""
+trial_6_guess=
+"""
+"""
+
+trial_7_expression=
+"""
+"""
+trial_7_guess=
+"""
+"""
+
+trial_8_expression=
+"""
+"""
+trial_8_guess=
+"""
+"""
+
+trial_9_expression=
+"""
+"""
+trial_9_guess=
+"""
+"""
+
+trial_10_expression=
+"""
+"""
+trial_10_guess=
+"""
+"""
